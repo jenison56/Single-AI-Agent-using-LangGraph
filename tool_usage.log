@@ -1,0 +1,4 @@
+2025-11-11 11:45:31,222 - INFO - Tool used: calculate | Args: {'expression': '2+1'}
+2025-11-11 11:45:58,054 - INFO - Tool used: google_search | Args: {'query': 'who is jadeja'}
+2025-11-11 11:51:53,888 - INFO - Tool used: calculate | Args: {'expression': '5 + 5'}
+2025-11-11 11:52:27,393 - INFO - Tool used: get_weather | Args: {'city': 'New York'}
